@@ -119,6 +119,8 @@ const App = () => {
     try {
       await axios.post(`${API_BASE_URL}/deliveries`, payload);
       setDeliveredIds(prev => [...prev, custId]);
+      const audio = new Audio('/faaa.mp3');
+      audio.play().catch(e => console.log("Audio play blocked by browser. User must interact first."));
       alert(`✅ Delivered to ${customer.name}`);
     } catch (err) { alert("❌ Save Failed"); }
   };
