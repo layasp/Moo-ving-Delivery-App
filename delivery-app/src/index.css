@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body {
+  /* This will turn the entire app background pink */
+  @apply bg-pink-500;
+}
